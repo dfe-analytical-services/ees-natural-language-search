@@ -13,6 +13,5 @@ class RerankerDatasetResponse(StrictCamelModel):
     subject_id: str
     title: str
     description: str
-    relevance_reason: str
     relevant_filters: list[str]
     relevance_score: float

@@ -77,7 +77,6 @@
           "subjectId": "6806855d-79e6-4abd-ed1f-08dec09638f8",
           "title": "Persistent absence in schools",
           "description": "Persistent absence measures, year to date only, updated each publication week. Figures are provided at the local authority, regional and national level for state-funded primary, secondary and special schools.",
-          "relevanceReason": "This dataset provides persistent absence measures specifically for state-funded secondary schools at the local authority level, including London, which directly matches the query requirements.",
           "relevantFilters": [
             "Education phase"
           ],
@@ -155,7 +154,6 @@
               }
             ]
           },
-          "relevanceReason": "This dataset provides persistent absence measures specifically for state-funded secondary schools at the local authority level, including London, which directly matches the query requirements.",
           "autoSelectedFilterItems": {},
           "unfilteredFilters": [],
           "validationErrors": [],

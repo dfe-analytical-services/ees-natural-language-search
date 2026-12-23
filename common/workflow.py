@@ -76,7 +76,6 @@ async def run_workflow(user_query: str, publication_id: str):
                 subject_id=relevant_dataset.subject_id,
                 title=relevant_dataset.title,
                 description=relevant_dataset.description,
-                relevance_reason=dataset.relevanceReason,
                 relevant_filters=dataset.relevantFilters,
                 relevance_score=relevant_dataset.relevance_score,
             )
@@ -104,8 +103,6 @@ async def run_workflow(user_query: str, publication_id: str):
         input=reranker_result.total_tokens_used.input,
         output=reranker_result.total_tokens_used.output,
     )
-
-    relevance_reasons_by_file_id = {dataset.file_id: dataset.relevance_reason for dataset in reranker_datasets}
 
     logger.info("Getting subject meta for shortlisted datasets")
     ees_data_api_client = EesDataApiClient(base_url=os.environ["EES_URL_API_DATA"])
@@ -229,7 +226,6 @@ async def run_workflow(user_query: str, publication_id: str):
                 time_period_requirement=time_period_requirement,
                 location_results=location_results,
                 location_requirements=location_requirements,
-                relevance_reason=relevance_reasons_by_file_id.get(file_id),
             )
         )
 
