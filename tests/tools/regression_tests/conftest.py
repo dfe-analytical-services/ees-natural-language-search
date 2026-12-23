@@ -77,7 +77,6 @@ def build_pipeline_events() -> Callable[..., list[dict]]:
                 **{
                     **DATASET_DEFAULTS,
                     "file_id": dataset.file_id,
-                    "relevance_reason": "Relevant",
                     "relevant_filters": [],
                     "relevance_score": 90 - index * 10,
                 }

@@ -53,6 +53,7 @@ Before returning your answer, think through each dataset systematically:
 1. What does the query actually need to be answered? (identify the key data requirements)
 2. Identify the potential filters that the user has mentioned in the query requirements
 3. For each dataset: does it satisfy one or more of those requirements?
+4. For each dataset you intend to shortlist: identify exactly why it addresses the query. Use this only to decide, and do not include it in your answer.
 
 ---
 
@@ -74,7 +75,6 @@ Return only a valid JSON object in this exact structure:
         {
             "fileId": "<exact fileId from metadata>",
             "title": "<exact title from metadata>",
-            "relevanceReason": "1-2 brief sentences explaining exactly why this dataset addresses the query for a user summary. This should be separate from the dataset description.",
             "relevantFilters": ["a list of the exact filter names that were deemed to be relevant to the user query"]
         }
     ],
@@ -171,7 +171,7 @@ async def run_reranking_agent(
 
     # Note that `relevantFilters` in the reranker response is for information only
     # to return in the RerankerEventResponse,
-    # to justify the shortlisted datasets along with the relevance reason.
+    # to justify the shortlisted datasets.
     # The values don't affect the actual filtering of datasets in the filter selection agent
     # run next in the next pipeline step.
 

@@ -483,7 +483,6 @@ def build_final_dataset_response(
     time_period_requirement: str | None,
     location_results: DatasetLocations | None,
     location_requirements: list[str],
-    relevance_reason: str | None,
 ) -> FinalDatasetResponse:
     subject_meta = dataset.subject_meta
     validation_errors: list[DatasetValidationError] = []
@@ -526,7 +525,6 @@ def build_final_dataset_response(
         indicators=indicators,
         time_period=time_period,
         geographic_levels=locations,
-        relevance_reason=relevance_reason,
         auto_selected_filter_items=auto_selected_filter_items,
         unfiltered_filters=unfiltered_filters,
         validation_errors=validation_errors,

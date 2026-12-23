@@ -107,7 +107,6 @@ class FinalDatasetResponse(StrictCamelModel):
     indicators: list[IndicatorSelectionItem] = Field(default_factory=list)
     time_period: TimePeriodRange | None = None
     geographic_levels: DatasetLocations | None = None
-    relevance_reason: str | None = None
     auto_selected_filter_items: dict[str, AutoSelectedFilterItem] = Field(
         default_factory=dict,
         description=(

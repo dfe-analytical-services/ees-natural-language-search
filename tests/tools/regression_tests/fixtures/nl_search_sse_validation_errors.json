@@ -77,7 +77,6 @@
           "subjectId": "10ea4c1e-2124-4da4-ed21-08dec09638f8",
           "title": "Reasons for absence and attendance",
           "description": "Daily and weekly local authority, regional and national reasons for pupil attendance and absence. Figures are provided for state-funded primary, secondary and special schools.",
-          "relevanceReason": "This dataset includes daily and weekly reasons for pupil attendance and absence, including specific attendance reasons such as being on holiday, and covers the relevant recent time frame.",
           "relevantFilters": [
             "Attendance reason",
             "Time frame"
@@ -165,7 +164,6 @@
               }
             ]
           },
-          "relevanceReason": "This dataset includes daily and weekly reasons for pupil attendance and absence, including specific attendance reasons such as being on holiday, and covers the relevant recent time frame.",
           "autoSelectedFilterItems": {},
           "unfilteredFilters": [
             "Education phase"

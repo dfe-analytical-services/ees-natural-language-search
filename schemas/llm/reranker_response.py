@@ -18,7 +18,6 @@ class QueryRequirements(StrictModel):
 class ShortlistedDataset(StrictModel):
     fileId: str
     title: str = ""
-    relevanceReason: str = ""
     relevantFilters: list[str] = Field(default_factory=list)
 
 
